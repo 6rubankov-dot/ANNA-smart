@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Анечка — 12 июня 1965</title>
+  <meta name="description" content="Тёплая праздничная история для Ани — о дне 12 июня 1965 года, Ленинграде, музыке, кино, космосе и любви близких." />
+  <meta property="og:title" content="Анечка — 12 июня 1965" />
+  <meta property="og:description" content="Праздничный сайт для Ани в эстетике советских 60-х." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&family=Oswald:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    /* ----- переменные и сброс ----- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root, [data-theme="light"] {
+      --text-xs: clamp(0.7rem, 0.65rem + 0.25vw, 0.85rem);
+      --text-sm: clamp(0.8rem, 0.75rem + 0.3vw, 0.95rem);
+      --text-base: clamp(0.9rem, 0.85rem + 0.35vw, 1.05rem);
+      --text-lg: clamp(1rem, 0.95rem + 0.45vw, 1.3rem);
+      --text-xl: clamp(1.3rem, 1.1rem + 0.7vw, 1.9rem);
+      --text-2xl: clamp(1.8rem, 1.4rem + 1.5vw, 3rem);
+      --text-3xl: clamp(2.2rem, 1.6rem + 2.2vw, 4.2rem);
+      --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem; --space-4: 1rem;
+      --space-5: 1.25rem; --space-6: 1.5rem; --space-8: 2rem; --space-10: 2.5rem;
+      --space-12: 3rem; --space-16: 4rem; --space-20: 5rem; --space-24: 6rem;
+      --color-bg: #f4eddc;
+      --color-surface: #fbf6ea;
+      --color-surface-2: #efe3c6;
+      --color-surface-offset: #ddd0ad;
+      --color-border: #8e2c22;
+      --color-divider: #b49763;
+      --color-text: #2a2019;
+      --color-text-muted: #6d5a4b;
+      --color-text-faint: #927e69;
+      --color-primary: #a63024;
+      --color-primary-hover: #86251c;
+      --color-primary-highlight: #f0d8c2;
+      --color-secondary: #3d5d4f;
+      --color-gold: #bb8d2f;
+      --color-star: #d5ae47;
+      --radius-sm: 0.375rem; --radius-md: 0.7rem; --radius-lg: 1rem; --radius-xl: 1.5rem; --radius-full: 9999px;
+      --shadow-sm: 0 2px 4px rgba(42,32,25,.08);
+      --shadow-md: 0 8px 24px rgba(42,32,25,.12);
+      --shadow-lg: 0 18px 40px rgba(42,32,25,.16);
+      --font-display: 'Oswald', Impact, sans-serif;
+      --font-body: 'PT Serif', Georgia, serif;
+      --content-default: 1100px;
+      --transition: 180ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    [data-theme="dark"] {
+      --color-bg: #171311;
+      --color-surface: #211a17;
+      --color-surface-2: #302621;
+      --color-surface-offset: #3c2d26;
+      --color-border: #c6685b;
+      --color-divider: #6e5842;
+      --color-text: #f3ead9;
+      --color-text-muted: #d2bea3;
+      --color-text-faint: #a88f78;
+      --color-primary: #df6e5c;
+      --color-primary-hover: #ef8472;
+      --color-primary-highlight: #4f2b25;
+      --color-secondary: #7fa590;
+      --color-gold: #dfb553;
+      --color-star: #f0ca71;
+      --shadow-sm: 0 2px 4px rgba(0,0,0,.25);
+      --shadow-md: 0 8px 24px rgba(0,0,0,.35);
+      --shadow-lg: 0 18px 40px rgba(0,0,0,.42);
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: var(--font-body);
+      font-size: var(--text-base);
+      line-height: 1.65;
+      color: var(--color-text);
+      background: radial-gradient(circle at top left, rgba(213,174,71,.12), transparent 22%),
+                  linear-gradient(180deg, var(--color-bg), #efe2c0 42%, var(--color-bg) 100%);
+      background-attachment: fixed;
+      position: relative;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image: linear-gradient(rgba(255,255,255,.02), rgba(0,0,0,.02)),
+                        radial-gradient(rgba(42,32,25,.04) 0.6px, transparent 0.8px);
+      background-size: auto, 10px 10px;
+      opacity: .55;
+      mix-blend-mode: multiply;
+      z-index: -1;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+    /* доступность */
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: auto;
+    }
+    .skip-link:focus {
+      left: var(--space-4);
+      top: var(--space-4);
+      z-index: 1000;
+      background: var(--color-primary);
+      color: #fff;
+      padding: var(--space-3) var(--space-4);
+      border-radius: var(--radius-md);
+    }
+    .container {
+      width: calc(100% - 2rem);
+      max-width: var(--content-default);
+      margin: 0 auto;
+    }
+    .headline-name {
+      font-weight: 700;
+      font-size: 1.12em;
+      color: var(--color-primary);
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+    }
+    /* шапка */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(14px);
+      background: rgba(244,237,220,.78);
+      border-bottom: 1px solid rgba(166,48,36,.16);
+    }
+    [data-theme="dark"] .site-header {
+      background: rgba(23,19,17,.8);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-4);
+      padding: var(--space-3) 0;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+      text-decoration: none;
+    }
+    .brand-mark {
+      width: 2.4rem;
+      height: 2.4rem;
+      border-radius: 50%;
+      background: linear-gradient(145deg, var(--color-primary), #d17054);
+      color: #fff8ee;
+      display: grid;
+      place-items: center;
+      box-shadow: var(--shadow-sm);
+      border: 2px solid rgba(255,255,255,.35);
+    }
+    .brand-mark svg {
+      width: 1.3rem;
+      height: 1.3rem;
+    }
+    .brand-text small {
+      display: block;
+      font-size: 0.65rem;
+      color: var(--color-text-muted);
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .brand-text strong {
+      font-family: var(--font-display);
+      font-size: clamp(0.9rem, 4vw, 1.3rem);
+      letter-spacing: .02em;
+      text-transform: uppercase;
+      font-weight: 500;
+    }
+    .theme-toggle {
+      min-width: 44px;
+      min-height: 44px;
+      border-radius: var(--radius-full);
+      border: 1px solid rgba(166,48,36,.2);
+      background: var(--color-surface);
+      color: var(--color-text);
+      display: inline-grid;
+      place-items: center;
+      cursor: pointer;
+      font-size: 1.4rem;
+      transition: transform var(--transition), background var(--transition);
+    }
+    /* герой */
+    .hero {
+      padding: clamp(var(--space-8), 6vw, var(--space-20)) 0 var(--space-8);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-8);
+    }
+    @media (min-width: 860px) {
+      .hero-grid {
+        grid-template-columns: 1.2fr 0.9fr;
+      }
+    }
+    .hero-copy {
+      background: linear-gradient(180deg, rgba(251,246,234,.92), rgba(239,227,198,.85));
+      border: 1px solid rgba(166,48,36,.16);
+      border-radius: var(--radius-xl);
+      padding: clamp(var(--space-5), 5vw, var(--space-10));
+      box-shadow: var(--shadow-md);
+      position: relative;
+    }
+    [data-theme="dark"] .hero-copy {
+      background: linear-gradient(180deg, rgba(33,26,23,.94), rgba(48,38,33,.9));
+    }
+    .hero-copy::after {
+      content: "12 • 06 • 1965";
+      position: absolute;
+      right: 1rem;
+      top: 1rem;
+      font-family: var(--font-display);
+      font-size: clamp(0.7rem, 0.6rem + 1vw, 1.1rem);
+      color: rgba(166,48,36,.15);
+      letter-spacing: .1em;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      padding: 0.3rem 0.8rem;
+      border-radius: var(--radius-full);
+      background: rgba(187,141,47,.14);
+      color: var(--color-text-muted);
+      font-size: var(--text-xs);
+      text-transform: uppercase;
+      letter-spacing: .12em;
+    }
+    .hero h1 {
+      margin: var(--space-4) 0 var(--space-3);
+      font-family: var(--font-display);
+      font-size: var(--text-3xl);
+      line-height: 1;
+      letter-spacing: .02em;
+      text-transform: uppercase;
+    }
+    .hero-lead {
+      font-size: var(--text-lg);
+      max-width: 32ch;
+    }
+    .hero-note {
+      margin-top: var(--space-5);
+      padding-left: var(--space-4);
+      border-left: 3px solid var(--color-gold);
+      color: var(--color-text-muted);
+    }
+    .poster-card {
+      border-radius: var(--radius-xl);
+      background: linear-gradient(180deg, rgba(166,48,36,.92), rgba(121,28,20,.95)), var(--color-primary);
+      color: #fff6e8;
+      padding: clamp(var(--space-5), 5vw, var(--space-10));
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 260px;
+      position: relative;
+      isolation: isolate;
+    }
+    .poster-card::before {
+      content: "";
+      position: absolute;
+      width: 10rem;
+      height: 10rem;
+      right: -2rem;
+      top: -2rem;
+      border-radius: 50%;
+      background: rgba(255,231,184,.14);
+      z-index: -1;
+    }
+    .poster-top {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-display);
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      font-size: var(--text-sm);
+    }
+    .poster-main {
+      margin: var(--space-6) 0;
+    }
+    .poster-main strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: clamp(2.2rem, 8vw, 4.2rem);
+      line-height: 0.95;
+      text-transform: uppercase;
+    }
+    .poster-main span {
+      display: block;
+      margin-top: var(--space-3);
+      font-size: var(--text-lg);
+      max-width: 18ch;
+    }
+    .film-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-3);
+      margin-top: var(--space-4);
+    }
+    .film-strip img {
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: var(--radius-lg);
+      border: 2px solid rgba(166,48,36,.12);
+    }
+    /* общие карточки и секции */
+    .section-card {
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      background: var(--color-surface);
+      border: 1px solid rgba(61,93,79,.18);
+      box-shadow: var(--shadow-md);
+      padding: clamp(var(--space-4), 4vw, var(--space-8));
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+    .section-card--accent {
+      background: linear-gradient(180deg, rgba(166,48,36,.08), rgba(187,141,47,.08)), var(--color-surface);
+      border-color: rgba(166,48,36,.24);
+    }
+    .section-card--green {
+      background: linear-gradient(180deg, rgba(61,93,79,.1), rgba(61,93,79,.04)), var(--color-surface);
+      border-color: rgba(61,93,79,.2);
+    }
+    .section-card--image {
+      padding: 0;
+    }
+    .section-card--image img {
+      width: 100%;
+      min-height: 200px;
+      object-fit: cover;
+    }
+    .caption {
+      padding: var(--space-3) var(--space-4);
+      font-size: var(--text-sm);
+      color: var(--color-text-muted);
+      background: color-mix(in srgb, var(--color-surface), transparent 5%);
+      border-top: 1px solid rgba(166,48,36,.12);
+    }
+    .section-heading {
+      margin-bottom: var(--space-8);
+      display: grid;
+      gap: var(--space-2);
+    }
+    .section-heading .label {
+      font-size: var(--text-xs);
+      text-transform: uppercase;
+      letter-spacing: .16em;
+      color: var(--color-primary);
+      font-family: var(--font-display);
+    }
+    .section-heading h2 {
+      font-family: var(--font-display);
+      font-size: var(--text-2xl);
+      line-height: 1.1;
+      margin: 0;
+      text-transform: uppercase;
+    }
+    /* сетки – все адаптивные */
+    .story-grid, .timeline-grid, .culture-grid, .space-grid, .lifestyle-grid {
+      display: grid;
+      gap: var(--space-6);
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 720px) {
+      .story-grid { grid-template-columns: 1.08fr 0.92fr; }
+      .timeline-grid { grid-template-columns: repeat(3, 1fr); }
+      .lifestyle-grid { grid-template-columns: repeat(2, 1fr); }
+      .culture-grid { grid-template-columns: 0.9fr 1.1fr; }
+      .space-grid { grid-template-columns: 1.1fr 0.9fr; }
+    }
+    .timeline-item {
+      position: relative;
+      padding-top: var(--space-6);
+    }
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 3rem;
+      height: 3px;
+      background: linear-gradient(90deg, var(--color-primary), var(--color-gold));
+      border-radius: var(--radius-full);
+    }
+    .editorial-pull {
+      padding: clamp(var(--space-5), 4vw, var(--space-10));
+      border-radius: var(--radius-xl);
+      background: linear-gradient(135deg, rgba(187,141,47,.16), rgba(166,48,36,.1));
+      border: 1px solid rgba(187,141,47,.3);
+    }
+    .menu-list, .gift-list, .song-list {
+      list-style: none;
+      display: grid;
+      gap: var(--space-3);
+      margin-top: var(--space-4);
+    }
+    .menu-list li, .gift-list li, .song-list li {
+      padding: var(--space-3) var(--space-4);
+      border-radius: var(--radius-md);
+      background: rgba(255,255,255,.36);
+      border: 1px solid rgba(166,48,36,.1);
+    }
+    [data-theme="dark"] .menu-list li,
+    [data-theme="dark"] .gift-list li,
+    [data-theme="dark"] .song-list li {
+      background: rgba(255,255,255,.03);
+    }
+    .facts-line {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+      margin-top: var(--space-5);
+    }
+    .fact-pill {
+      border-radius: var(--radius-full);
+      padding: 0.4rem 0.9rem;
+      background: rgba(61,93,79,.12);
+      border: 1px solid rgba(61,93,79,.18);
+      font-size: var(--text-sm);
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: var(--space-3);
+      margin-top: var(--space-5);
+    }
+    .gallery-grid figure {
+      margin: 0;
+      border-radius: var(--radius-lg);
+      background: var(--color-surface-2);
+      border: 1px solid rgba(166,48,36,.1);
+      overflow: hidden;
+    }
+    .gallery-grid img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+    }
+    .gallery-grid figcaption {
+      padding: var(--space-2) var(--space-3);
+      font-size: var(--text-xs);
+      color: var(--color-text-muted);
+    }
+    .closing-card {
+      padding: clamp(var(--space-6), 5vw, var(--space-12));
+      background: linear-gradient(180deg, rgba(166,48,36,.08), rgba(187,141,47,.12)), var(--color-surface);
+      border: 1px solid rgba(166,48,36,.22);
+      border-radius: var(--radius-xl);
+      text-align: center;
+    }
+    .closing-card h2 {
+      font-family: var(--font-display);
+      font-size: var(--text-2xl);
+      margin-bottom: var(--space-5);
+    }
+    .footer {
+      padding: var(--space-8) 0 var(--space-12);
+      color: var(--color-text-muted);
+      font-size: var(--text-sm);
+      text-align: center;
+    }
+    /* лайтбокс */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(19, 13, 11, .92);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 200;
+      padding: var(--space-4);
+    }
+    .lightbox.is-open {
+      display: flex;
+    }
+    .lightbox-dialog {
+      position: relative;
+      width: min(95vw, 1000px);
+      background: var(--color-surface);
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 0.7rem;
+      right: 0.7rem;
+      min-width: 44px;
+      min-height: 44px;
+      border-radius: var(--radius-full);
+      background: rgba(0,0,0,0.6);
+      color: #fff;
+      border: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+      z-index: 2;
+    }
+    .lightbox img {
+      width: 100%;
+      max-height: 75vh;
+      object-fit: contain;
+      display: block;
+      background: #120f0e;
+    }
+    .lightbox-caption {
+      padding: var(--space-3) var(--space-4);
+      color: var(--color-text-muted);
+      background: var(--color-surface);
+      font-size: var(--text-sm);
+    }
+    /* улучшения для мобильных */
+    @media (max-width: 640px) {
+      .container {
+        width: calc(100% - 1.2rem);
+      }
+      .brand-mark {
+        width: 2rem;
+        height: 2rem;
+      }
+      .brand-mark svg {
+        width: 1rem;
+        height: 1rem;
+      }
+      .hero-copy::after {
+        font-size: 0.6rem;
+        top: 0.6rem;
+        right: 0.8rem;
+      }
+      .section-card {
+        padding: var(--space-5);
+      }
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .film-strip {
+        gap: var(--space-2);
+      }
+      .poster-main strong {
+        font-size: clamp(1.8rem, 7vw, 3rem);
+      }
+      .timeline-item::before {
+        width: 2rem;
+      }
+    }
+    @media (max-width: 480px) {
+      .brand-text strong {
+        font-size: 0.75rem;
+      }
+      .brand-text small {
+        font-size: 0.55rem;
+      }
+      .hero h1 {
+        font-size: clamp(1.8rem, 8vw, 2.8rem);
+      }
+      .film-strip {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .film-strip img:last-child {
+        grid-column: span 2;
+      }
+    }
+    /* прочие мелочи */
+    .zoomable {
+      cursor: zoom-in;
+      transition: opacity 0.2s;
+    }
+    button, a, .zoomable {
+      -webkit-tap-highlight-color: transparent;
+    }
+  </style>
+</head>
+<body>
+<a class="skip-link" href="#content">Перейти к содержанию</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="brand" aria-label="На начало страницы">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M32 6L37.8 22.5H55L41 32.7L46.4 49L32 39L17.6 49L23 32.7L9 22.5H26.2L32 6Z" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <small>12 июня 1965</small>
+        <strong><span class="headline-name">Анечка</span> — день, когда мир стал теплее</strong>
+      </span>
+    </a>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Переключить тему">☾</button>
+    </div>
+  </div>
+</header>
+
+<main id="content">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Ленинград • музыка • космос • любовь</span>
+        <h1><span class="headline-name">Аня</span>, твой день — целая эпоха</h1>
+        <p class="hero-lead">Этот июньский день подарил миру не только новые надежды, но и тебя — нашу дорогую, светлую, удивительную <span class="headline-name">Анну</span>.</p>
+        <p>12 июня 1965 года Ленинград звучал песнями, страна смотрела в космос, а мир жил большими мечтами. И именно в этот день появилась ты — <span class="headline-name">Анечка</span>, часть красивой истории времени, в котором было столько веры, света и ожидания чуда.</p>
+        <p class="hero-note">Здесь собрана добрая история о твоём дне рождения: каким был мир, чем дышал Ленинград, что звучало по радио, что ставили на стол и почему твой день будто с самого начала был отмечен особым светом.</p>
+      </div>
+      <div class="hero-visual">
+        <div class="poster-card" aria-label="Плакат-поздравление для Ани">
+          <div class="poster-top">
+            <span>С днём рождения</span>
+            <span>1965 • 2026</span>
+          </div>
+          <div class="poster-main">
+            <strong><span class="headline-name" style="color:#fff6e8; font-size:inherit;">Анна</span></strong>
+            <span>Вселенная подарила нам тебя в субботу, 12 июня 1965 года.</span>
+          </div>
+          <div class="poster-bottom">
+            <span>Ленинград</span>
+            <span>город музыки, космоса и новой жизни</span>
+          </div>
+        </div>
+        <div class="film-strip" aria-label="Фотографии для атмосферы советских 60-х">
+          <img class="zoomable" src="https://735606.selcdn.ru/thumbnails/photos/n/g/h/ngh52b3194fddd1b_1024.jpg" alt="Ленинградская городская сцена 1960-х годов" loading="lazy">
+          <img class="zoomable" src="https://735606.selcdn.ru/thumbnails/photos/1/k/2/1k252b31954967e1_1024.jpg" alt="Городская жизнь Ленинграда" loading="lazy">
+          <img class="zoomable" src="https://735606.selcdn.ru/thumbnails/photos/o/x/v/oxv52b3195e583cb_1024.jpg" alt="Советская улица" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-heading">
+        <span class="label">Начало истории</span>
+        <h2>День, когда родилась <span class="headline-name">Аня</span></h2>
+        <p>Этот день 1965 года был особенным не только для мира, но и для тебя. Пока ты делала свои первые вдохи, рядом уже звучали новости, музыка, ожидание перемен и большое чувство будущего.</p>
+      </div>
+      <div class="story-grid">
+        <article class="section-card section-card--accent">
+          <h3>Особенный июнь</h3>
+          <p>12 июня, когда ты впервые увидела этот мир, он жил в эпоху грандиозных надежд, космических свершений и начала «эпохи застоя». Мы собрали для тебя живой срез времени — от новостей твоего родного города до песен и фильмов, которые тогда обсуждала вся страна.</p>
+          <p>Пока ты делала свои первые вдохи, в мире происходили события, определившие ход истории на десятилетия вперёд. Этот день запомнился не одной новостью, а целым созвездием знаковых моментов.</p>
+        </article>
+        <figure class="section-card section-card--image">
+          <img class="zoomable" src="https://spbarchives.ru/documents/10157/320604/13-14?t=1392111728360" alt="Архивный разворот о Ленинграде" loading="lazy">
+          <figcaption class="caption">Ленинград той эпохи — живой, строящийся, музыкальный и полный ожиданий.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-heading">
+        <span class="label">12 июня 1965</span>
+        <h2>Что происходило в мире</h2>
+        <p>Мир в день рождения <span class="headline-name">Анны</span> смотрел и в небо, и в будущее. Политика, космос, телевидение, кино и новые символы свободы переплетались в один большой исторический кадр.</p>
+      </div>
+      <div class="timeline-grid">
+        <article class="section-card timeline-item">
+          <strong>Мир смотрел в небо</strong>
+          <p>12 июня 1965 года астрономы объявили об открытии «голубых галактик» — далёких звёздных систем, и это стало важным шагом в изучении Вселенной. В день рождения <span class="headline-name">Анны</span> мир смотрел в небо с надеждой.</p>
+        </article>
+        <article class="section-card timeline-item section-card--green">
+          <strong>Политика и перемены</strong>
+          <p>В разгаре была Холодная война. В Париже разногласиями завершались переговоры европейских лидеров, а за океаном обсуждали Ford Mustang — новую мечту о свободе и движении.</p>
+        </article>
+        <article class="section-card timeline-item">
+          <strong>Экран без расстояний</strong>
+          <p>В этот же день в эфир вышла очередная телевизионная программа через спутник «Молния-1». Телевидение будто училось стирать расстояния — и само время становилось ближе.</p>
+        </article>
+      </div>
+      <div class="editorial-pull" style="margin-top: var(--space-6);">
+        <p>В советских кинотеатрах готовили премьеру эпопеи «Война и мир», а космическая тема уже была самым ярким и любимым образом искусства и культуры.</p>
+        <cite>1965 — год больших экранов и больших надежд</cite>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-heading">
+        <span class="label">СССР</span>
+        <h2>Страна, в которой ты появилась</h2>
+        <p>Советский Союз жил на стыке реформ, ожиданий изобилия и гордости за космос. Именно в такой момент родилась наша дорогая <span class="headline-name">Анечка</span>.</p>
+      </div>
+      <div class="story-grid">
+        <article class="section-card">
+          <h3>Начало новой эпохи</h3>
+          <p>Страной всего восемь месяцев как руководил Леонид Ильич Брежнев. Начинались восемнадцать лет его правления — время, которое позже назовут «эпохой застоя», а тогда оно только начинало разворачиваться.</p>
+          <p>Страна входила в период грандиозных экономических реформ — реформы Косыгина. Они обещали сделать жизнь лучше, и в магазинах уже появлялись первые признаки будущего изобилия.</p>
+        </article>
+        <article class="section-card section-card--accent">
+          <h3>Гордость за космос и музыку</h3>
+          <p>Всего тремя месяцами раньше Алексей Леонов впервые вышел в открытый космос. Гордость переполняла каждого, а в день твоего рождения, <span class="headline-name">Аня</span>, по радио звучали песни Эдиты Пьехи и Муслима Магомаева.</p>
+          <p>Их пластинки разлетались как горячие пирожки. Страна верила в науку, любила музыку и очень хотела жить красиво.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-heading">
+        <span class="label">Ленинград</span>
+        <h2>Твой город хорошел вместе с тобой</h2>
+        <p>Ленинград 1965 года был не просто красивым городом — он переживал сильный и трогательный момент собственной истории. И с самого начала твоя судьба оказалась связана с этим особым временем.</p>
+      </div>
+      <div class="culture-grid">
+        <article class="section-card section-card--green">
+          <h3>Город-герой и музыкальная весна</h3>
+          <p>Ровно за месяц до твоего рождения, 8 мая, Ленинграду присвоили звание «Город-Герой». Этот день запомнился слезами радости ветеранов и праздничным салютом — твой город дышал новой жизнью.</p>
+          <p>А уже 12 июня 1965 года в Ленинграде впервые прошёл фестиваль «Ленинградская музыкальная весна». Со сцен звучали свежие мелодии, а во дворах читали стихи.</p>
+        </article>
+        <div class="section-card section-card--image">
+          <img class="zoomable" src="https://735606.selcdn.ru/thumbnails/photos/g/4/y/g4y52b319706c4ab_1024.jpg" alt="Ленинградские улицы и жители в 1960-е" loading="lazy">
+          <div class="caption">Новые кварталы, проспекты, дворы и музыка — город рос, как и твоя будущая история.</div>
+        </div>
+      </div>
+      <div class="story-grid" style="margin-top: var(--space-6);">
+        <article class="section-card">
+          <h3>Новый городской ритм</h3>
+          <p>Строились новые кварталы на Наличной улице, Витебском проспекте, на бульваре Новаторов. Ленинград становился просторнее, светлее, современнее.</p>
+          <p>И хочется думать, что он хорошел вместе с тобой, <span class="headline-name">Аня</span>, словно заранее готовил красивый фон для твоей жизни.</p>
+        </article>
+        <div class="section-card section-card--image">
+          <img class="zoomable" src="https://735606.selcdn.ru/thumbnails/photos/9/d/8/9d852b31a204cc35_1024.jpg" alt="Городская архитектура и повседневная жизнь" loading="lazy">
+          <div class="caption">Ленинград середины шестидесятых — город надежды, строительства и живого движения.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-heading">
+        <span class="label">Атмосфера 1965-го</span>
+        <h2>Мода, стол и подарки</h2>
+        <p>Чтобы почувствовать день рождения <span class="headline-name">Анечки</span> по-настоящему, важно вспомнить не только громкие события, но и самые тёплые бытовые детали времени.</p>
+      </div>
+      <div class="lifestyle-grid">
+        <article class="section-card section-card--accent">
+          <h3>Немного о моде</h3>
+          <p>В 1965 году советские девушки носили платья-трапеции, строгие жакеты и туфли-лодочки. Особой популярностью пользовались причёски «бабетта» и шиньоны, а мини-юбки только начинали робко появляться в столичных журналах.</p>
+          <p>Но главное украшение оставалось неизменным — искренняя улыбка. И кажется, это подходит тебе лучше любой моды, <span class="headline-name">Анна</span>.</p>
+        </article>
+        <div class="section-card section-card--image">
+          <!-- Вместо первого фото с чемоданами здесь два новых фото, адаптивно расположенных -->
+          <div style="display: flex; flex-direction: column; gap: 4px;">
+            <img class="zoomable" src="https://735606.selcdn.ru/thumbnails/photos/2019/09/05/htwppnhvkq6pserw_1024.jpg" alt="Винтажное фото к разделу о моде" loading="lazy">
+            <img class="zoomable" src="https://735606.selcdn.ru/thumbnails/photos/2023/04/03/wazsxcmhciikyy7g_1024.jpg" alt="Дополнительное винтажное фото" loading="lazy">
+          </div>
+          <!-- Подпись удалена по желанию -->
+        </div>
+        <article class="section-card section-card--green">
+          <h3>Что было на столах</h3>
+          <p>В день, когда в доме появилась <span class="headline-name">Анечка</span>, гости наверняка собрались за щедрым столом.</p>
+          <ul class="menu-list" aria-label="Типичное праздничное меню середины 1960-х">
+            <li>Оливье с докторской колбасой.</li>
+            <li>Сельдь под шубой.</li>
+            <li>Котлеты по-киевски и картофельное пюре.</li>
+            <li>Торт «Наполеон».</li>
+            <li>Лимонады «Дюшес» и «Буратино», а для тостов — советское шампанское.</li>
+          </ul>
+        </article>
+        <article class="section-card">
+          <h3>Что дарили и покупали</h3>
+          <ul class="gift-list" aria-label="Популярные подарки и покупки 1965 года">
+            <li>Часы «Победа» и «Заря» — желанный подарок.</li>
+            <li>Духи «Красная Москва» и пудра «Балет».</li>
+            <li>Плюшевые мишки и резиновые куклы для малышей.</li>
+            <li>Пластинки «Мелодия» с песнями Клавдии Шульженко.</li>
+            <li>Конфеты «Мишка на Севере», «Кара-Кум» и сгущёнка в банке.</li>
+            <li>В «Гостином дворе» и «Пассаже» можно было найти даже импортные ткани — настоящий дефицит.</li>
+          </ul>
+          <div class="facts-line">
+            <span class="fact-pill">Средняя зарплата: около 90–100 рублей</span>
+            <span class="fact-pill">Молоко: 28 копеек</span>
+            <span class="fact-pill">Картошка: 12 копеек</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-heading">
+        <span class="label">Кино и музыка</span>
+        <h2>Что звучало и что смотрели</h2>
+        <p>Год рождения <span class="headline-name">Анны</span> был наполнен мелодиями, которые знала вся страна, и фильмами, ставшими настоящими легендами.</p>
+      </div>
+      <div class="culture-grid">
+        <article class="section-card">
+          <h3>Кино 1965-го</h3>
+          <p>На экраны выходили «Операция „Ы“ и другие приключения Шурика», «Ко мне, Мухтар!» и первая часть «Войны и мира». Советский экран жил яркими сюжетами, узнаваемыми героями и большим вниманием всей страны.</p>
+          <p>В те месяцы кинозалы были местом общих эмоций, а премьеры обсуждали так же горячо, как сегодня важные новости.</p>
+        </article>
+        <article class="section-card section-card--accent">
+          <h3>Песни, которые знали все</h3>
+          <ul class="song-list" aria-label="Песни, популярные в 1965 году">
+            <li>«Как провожают пароходы» — Эдуард Хиль.</li>
+            <li>«Чёрный кот» — Тамара Миансарова.</li>
+            <li>«Лучший город Земли» — Муслим Магомаев.</li>
+            <li>А 12 июня радио транслировало концерт «Ленинградской музыкальной весны».</li>
+          </ul>
+        </article>
+      </div>
+      <div class="gallery-grid">
+        <figure>
+          <img src="https://735606.selcdn.ru/thumbnails/photos/u/h/9/uh95354f4fd7338b_1024.jpg" alt="Городская сцена и настроение времени" loading="lazy">
+          <figcaption>Ритм города и тёплая повседневность.</figcaption>
+        </figure>
+        <figure>
+          <img src="https://735606.selcdn.ru/thumbnails/photos/t/c/v/tcv53f759742c1da_1024.jpg" alt="Праздничные блюда и угощения эпохи" loading="lazy">
+          <figcaption>Праздничные угощения.</figcaption>
+        </figure>
+        <figure>
+          <img src="https://735606.selcdn.ru/thumbnails/photos/n/g/h/ngh52b3194fddd1b_1024.jpg" alt="Исторический кадр Ленинграда" loading="lazy">
+          <figcaption>У Московского вокзала.</figcaption>
+        </figure>
+        <figure>
+          <img src="https://735606.selcdn.ru/thumbnails/photos/g/4/y/g4y52b319706c4ab_1024.jpg" alt="Архитектура и пространство города" loading="lazy">
+          <figcaption>Город строился, звучал и жил полной жизнью.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-heading">
+        <span class="label">Космос</span>
+        <h2>Звёздный год <span class="headline-name">Ани</span></h2>
+        <p>1965-й словно сам хотел подсказать: этот год будет не обычным, а звёздным. И потому твоя история здесь так естественно соединяется с темой космоса.</p>
+      </div>
+      <div class="space-grid">
+        <article class="section-card section-card--green">
+          <h3>Космический год</h3>
+          <p>1965 год стал звёздным: полёт «Восхода-2», выход Леонова в открытый космос, новые миссии к Луне. Учёные продолжали обрабатывать данные и строили планы на покорение орбиты.</p>
+          <p>В твой день рождения, <span class="headline-name">Анна</span>, Вселенная словно улыбнулась: открытие голубых галактик стало красивым и добрым знаком.</p>
+        </article>
+        <article class="section-card section-card--accent">
+          <h3>Маленькая звёздочка</h3>
+          <p>Мальчишки и девчонки по всей стране мечтали о космосе и росли с верой в чудо. Мир замирал от восхищения перед смельчаками-космонавтами — и в этом же году родилась ты, наша маленькая звёздочка.</p>
+          <p>Поэтому кажется таким точным назвать твой год — годом красоты, космоса и новой жизни.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="closing-card">
+        <h2>Дорогая <span class="headline-name">Аня</span>!</h2>
+        <p>Ты появилась на свет в субботу, 12 июня 1965 года — в день, когда Ленинград, только что провозглашённый Городом-Героем, впервые встречал «Ленинградскую музыкальную весну», а учёные открывали новые галактики.</p>
+        <p>Твой родной город строился, звучали песни, и ты стала частью той светлой, полной надежд эпохи. Ты родилась в удивительное время — время великих открытий и смелых мечтаний, когда человек впервые шагнул в открытый космос, а страна верила в светлое будущее.</p>
+        <p>12 июня 1965 года — это день, когда Вселенная подарила нам тебя. И с тех пор каждый год этот день становится особенным праздником, потому что в этот день родилась замечательная женщина — ты.</p>
+        <p>Пусть каждый новый год приносит тебе столько же открытий и тепла, сколько их было в том удивительном июньском дне. С днём рождения, <span class="headline-name">Анечка</span>!</p>
+        <p class="closing-sign">С любовью, близкие и эта добрая история</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p>По мотивам газет «Ленинградская правда», «Вечерний Ленинград», журналов «Работница» и «Крокодил». 1965 — год красоты, космоса и новой жизни. С днём рождения, <span class="headline-name">Анна</span>!</p>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Увеличенное фото">
+  <div class="lightbox-dialog">
+    <button class="lightbox-close" type="button" aria-label="Закрыть увеличенное фото">✕</button>
+    <img id="lightboxImage" src="" alt="">
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+</div>
+
+<script>
+  (function() {
+    const root = document.documentElement;
+    const toggle = document.querySelector('[data-theme-toggle]');
+    let theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    function renderIcon() {
+      toggle.innerHTML = theme === 'dark' ? '<span aria-hidden="true">☀</span>' : '<span aria-hidden="true">☾</span>';
+      toggle.setAttribute('aria-label', theme === 'dark' ? 'Переключить на светлую тему' : 'Переключить на тёмную тему');
+    }
+    root.setAttribute('data-theme', theme);
+    renderIcon();
+    toggle.addEventListener('click', () => {
+      theme = theme === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', theme);
+      renderIcon();
+    });
+
+    // lightbox
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImage');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+    const closeBtn = lightbox.querySelector('.lightbox-close');
+    const zoomables = document.querySelectorAll('.zoomable');
+
+    function openLightbox(img) {
+      lightboxImg.src = img.src;
+      lightboxImg.alt = img.alt || '';
+      const figcaption = img.closest('figure')?.querySelector('figcaption') || img.closest('.section-card')?.querySelector('.caption');
+      lightboxCaption.textContent = figcaption ? figcaption.textContent.trim() : (img.alt || '');
+      lightbox.classList.add('is-open');
+      lightbox.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      closeBtn.focus();
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove('is-open');
+      lightbox.setAttribute('aria-hidden', 'true');
+      lightboxImg.src = '';
+      document.body.style.overflow = '';
+    }
+
+    zoomables.forEach(img => {
+      img.setAttribute('role', 'button');
+      img.setAttribute('aria-label', (img.alt || 'Фото') + '. Нажмите, чтобы увеличить');
+      img.addEventListener('click', () => openLightbox(img));
+      img.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openLightbox(img);
+        }
+      });
+      img.tabIndex = 0;
+    });
+
+    closeBtn.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && lightbox.classList.contains('is-open')) closeLightbox(); });
+  })();
+</script>
+</body>
+</html>
